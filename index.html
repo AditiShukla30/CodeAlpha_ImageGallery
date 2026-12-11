@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Visual Gallery</h1>
+        <p>Explore the beauty around us</p>
+    </header>
+
+    <main class="container">
+
+        <nav class="filters">
+            <button class="filter active" data-category="all">All</button>
+            <button class="filter" data-category="nature">Nature</button>
+            <button class="filter" data-category="architecture">Architecture</button>
+            <button class="filter" data-category="animals">Animals</button>
+            <button class="filter" data-category="technology">Technology</button>
+        </nav>
+
+        <section class="gallery" id="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Mountain lake">
+                <h3>Mountain View</h3>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800" alt="Modern architecture">
+                <h3>Modern Building</h3>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800" alt="Fox">
+                <h3>Wildlife</h3>
+            </div>
+
+            <div class="gallery-item" data-category="technology">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Computer circuit board">
+                <h3>Technology</h3>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Nature landscape">
+                <h3>Green Landscape</h3>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="Architecture">
+                <h3>City Design</h3>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800" alt="Lion">
+                <h3>Wild Animals</h3>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Forest">
+                <h3>Forest</h3>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="close">&times;</button>
+
+        <button class="prev" id="prev">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img src="" id="lightbox-img" alt="Selected image">
+            <p id="caption"></p>
+            <span id="counter"></span>
+        </div>
+
+        <button class="next" id="next">&#10095;</button>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Visual Gallery | Created with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
